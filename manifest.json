@@ -1,0 +1,11 @@
+
+{
+  "name": "INDAH KOST",
+  "short_name": "INDAH KOST",
+  "description": "Sistem Informasi Pelaporan Kerusakan Fasilitas Kos",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#245c3a"
+}

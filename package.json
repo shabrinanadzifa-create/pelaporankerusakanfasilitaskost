@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "supabase": "^3.6.0"
+  },
+  "dependencies": {
+    "web-push": "^4.0.0"
+  }
+}
